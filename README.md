@@ -29,7 +29,7 @@
 
 I'm a Full Stack Developer with more than 6 years of experience in the public sector, building and maintaining web systems and digital services.
 
-My current work is centered on **React, Next.js, TypeScript, Node.js, Prisma and PostgreSQL**. I also maintain institutional solutions built with **PHP and WordPress**, use **Docker / Compose** in local development and service setups, and use AI-assisted development workflows while keeping technical and human validation part of the process.
+My current work is centered on **React, Next.js, TypeScript, Node.js, Prisma and PostgreSQL**. I also maintain institutional solutions built with **PHP and WordPress**, use **Docker / Compose** in local development and service setups, and use AI-assisted development workflows while keeping technical and human validation as part of the process.
 
 ## Professional work
 
@@ -43,12 +43,9 @@ My current work is centered on **React, Next.js, TypeScript, Node.js, Prisma and
         <img src="https://raw.githubusercontent.com/LuPeBreak/lupebreak.github.io/main/src/assets/projects/site-gip.png" alt="GIP — Gestão Interna de Processos" width="96%" />
       </a>
       <br/><br/>
-      <p align="left">Internal system for tracking Procurement administrative processes, developed collaboratively and used daily by the responsible team.</p>
+      <p align="left">Internal system for tracking administrative processes in the Procurement department, developed collaboratively and used daily by the responsible team.</p>
       <p align="left"><strong>Stack:</strong> Next.js · TypeScript · Prisma · PostgreSQL</p>
-      <p>
-        <a href="https://gip.barramansa.rj.gov.br/"><img src="https://img.shields.io/badge/LIVE_SYSTEM-Open-0A66C2?style=flat-square&logo=googlechrome&logoColor=white" alt="Open GIP" /></a>
-        <img src="https://img.shields.io/badge/Code-Private-334155?style=flat-square&logo=github&logoColor=white" alt="Private repository" />
-      </p>
+      <p><a href="https://gip.barramansa.rj.gov.br/"><strong>Live system ↗</strong></a> · <sub>Private repository</sub></p>
     </td>
     <td width="50%" align="center" valign="top">
       <h3>Fábrica de Óculos</h3>
@@ -58,10 +55,7 @@ My current work is centered on **React, Next.js, TypeScript, Node.js, Prisma and
       <br/><br/>
       <p align="left">Production and order management system used daily by the municipal eyewear factory team.</p>
       <p align="left"><strong>Stack:</strong> Next.js · TypeScript · Prisma · PostgreSQL</p>
-      <p>
-        <a href="https://fabricadeoculos.barramansa.rj.gov.br/"><img src="https://img.shields.io/badge/LIVE_SYSTEM-Open-0A66C2?style=flat-square&logo=googlechrome&logoColor=white" alt="Open Fábrica de Óculos" /></a>
-        <img src="https://img.shields.io/badge/Code-Private-334155?style=flat-square&logo=github&logoColor=white" alt="Private repository" />
-      </p>
+      <p><a href="https://fabricadeoculos.barramansa.rj.gov.br/"><strong>Live system ↗</strong></a> · <sub>Private repository</sub></p>
     </td>
   </tr>
 </table>
@@ -78,10 +72,7 @@ My current work is centered on **React, Next.js, TypeScript, Node.js, Prisma and
       <br/><br/>
       <p align="left">Application that centralizes services, information and useful links for municipal employees.</p>
       <p align="left"><strong>Stack:</strong> React · TypeScript · Vite · Tailwind CSS</p>
-      <p>
-        <a href="https://portaldoservidor.barramansa.rj.gov.br/"><img src="https://img.shields.io/badge/LIVE_SYSTEM-Open-0A66C2?style=flat-square&logo=googlechrome&logoColor=white" alt="Open Portal do Servidor" /></a>
-        <img src="https://img.shields.io/badge/Code-Private-334155?style=flat-square&logo=github&logoColor=white" alt="Private repository" />
-      </p>
+      <p><a href="https://portaldoservidor.barramansa.rj.gov.br/"><strong>Live system ↗</strong></a> · <sub>Private repository</sub></p>
     </td>
     <td width="50%" align="center" valign="top">
       <h3>ADIT — Administração de Ativos e TI</h3>
@@ -91,21 +82,18 @@ My current work is centered on **React, Next.js, TypeScript, Node.js, Prisma and
       <br/><br/>
       <p align="left">Platform for IT assets, users and service requests. Developed and currently awaiting deployment.</p>
       <p align="left"><strong>Stack:</strong> Next.js · TypeScript · Prisma · PostgreSQL</p>
-      <p>
-        <a href="https://ti.barramansa.rj.gov.br/"><img src="https://img.shields.io/badge/PROJECT-View-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" alt="View ADIT" /></a>
-        <img src="https://img.shields.io/badge/Status-Awaiting_deployment-334155?style=flat-square" alt="Awaiting deployment" />
-      </p>
+      <p><a href="https://ti.barramansa.rj.gov.br/"><strong>View project ↗</strong></a> · <sub>Awaiting deployment</sub></p>
     </td>
   </tr>
 </table>
 
 <br/>
 
-<p align="center">
-  <strong>Institutional platforms</strong><br/>
+<p>
+  <strong>Other professional work:</strong>
   <a href="https://barramansa.rj.gov.br/">Municipality Website</a> ·
-  <a href="https://portaltransparencia.barramansa.rj.gov.br/">Transparency Portal</a><br/>
-  <sub>Creation, development and ongoing maintenance of their WordPress-based versions.</sub>
+  <a href="https://portaltransparencia.barramansa.rj.gov.br/">Transparency Portal</a>
+  — creation, development and ongoing maintenance of their WordPress-based versions.
 </p>
 
 ## Public projects & experiments
