@@ -11,13 +11,12 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,postgres,prisma,tailwind,git,github,docker" alt="React, Next.js, TypeScript, Node.js, PostgreSQL, Prisma, Tailwind CSS, Git, GitHub and Docker" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,postgres,prisma,tailwind,git" alt="React, Next.js, TypeScript, Node.js, PostgreSQL, Prisma, Tailwind CSS and Git" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/6%2B_years-Public_sector_web_development-334155?style=flat-square" alt="6+ years in public sector web development" />
   <img src="https://img.shields.io/badge/Focus-Full_Stack_Web-334155?style=flat-square" alt="Full Stack Web" />
-  <img src="https://img.shields.io/badge/Workflow-AI--assisted_with_human_validation-334155?style=flat-square" alt="AI-assisted development with human validation" />
 </p>
 
 ---
@@ -82,27 +81,27 @@ My current work is centered on **React, Next.js, TypeScript, Node.js, Prisma and
   <sub>Creation, development and ongoing maintenance of their WordPress-based versions.</sub>
 </p>
 
-## Selected public repositories
+## Public projects & experiments
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🧱 <a href="https://github.com/LuPeBreak/nbps-admin-template">NBPS Admin Template</a></h3>
-      <p>Reusable Next.js admin foundation with authentication, RBAC, PostgreSQL/Prisma, automated tests, GitHub Actions and AI-agent development guidelines.</p>
+      <p>Experimental Next.js admin foundation I'm evolving to support AI-assisted development workflows, with authentication, RBAC, PostgreSQL/Prisma, tests and GitHub Actions.</p>
     </td>
     <td width="50%" valign="top">
       <h3>🌱 <a href="https://github.com/LuPeBreak/apfam">APFAM</a></h3>
-      <p>Full Stack portal for a local producers association with public content, an administrative dashboard and role-based access control.</p>
+      <p>Short Full Stack project for a local producers association, built with an AI-assisted workflow and focused on public content and administrative management.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>💜 <a href="https://github.com/LuPeBreak/apoia-dev">Apoia.dev</a></h3>
-      <p>Creator support and donation platform built with Next.js, authentication, Stripe, Prisma and PostgreSQL.</p>
+      <p>Course project exploring a creator support and donation flow with Next.js, authentication, Stripe, Prisma and PostgreSQL.</p>
     </td>
     <td width="50%" valign="top">
       <h3>🌐 <a href="https://github.com/LuPeBreak/lupebreak.github.io">Portfolio</a></h3>
-      <p>Source code for my personal portfolio, where I showcase professional and study projects.</p>
+      <p>Source code for my personal portfolio, where I showcase professional work, experiments and study projects.</p>
     </td>
   </tr>
 </table>
